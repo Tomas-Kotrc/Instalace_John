@@ -29,4 +29,4 @@ HDS (fakturační jistič 3×25A — předpoklad, ověřit)
 ## Poznámky
 
 - Fakturační jistič 3×25A je předpoklad — ověřit na elektroměrovém rozvaděči.
-- Kabely: propoje řad CYA 6mm²; světla CYKY 3C×1,5mm²; zásuvky a 1F spotřebiče CYKY 3C×2,5mm²; sporák a kotel CYKY 5C×2,5mm² (předpoklad — ověřit).
+- Kabely: propoje řad CYA 6mm²; světla CYKY 3C×1,5mm²; zásuvky a 1F spotřebiče CYKY 3C×2,5mm²; sporák a kotel CYKY 5C×2,5mm².
